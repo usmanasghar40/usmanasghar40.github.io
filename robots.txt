@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://usmanasghar40.github.io/sitemap.xml
